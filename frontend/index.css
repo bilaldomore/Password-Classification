@@ -1,0 +1,138 @@
+
+/* Global Reset */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* Main Page */
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #eef2ff, #dbeafe);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    min-height: 100vh;
+    padding: 20px;
+}
+
+/* Main Container */
+.container {
+    background: #ffffff;
+    padding: 40px;
+
+    width: 100%;
+    max-width: 450px;
+
+    border-radius: 18px;
+    text-align: center;
+
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.10);
+}
+
+/* Heading */
+h1 {
+    color: #1e40af;
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+/* Description */
+p {
+    color: #64748b;
+    font-size: 15px;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+/* Password Input */
+input {
+    width: 100%;
+    padding: 15px;
+
+    margin: 15px 0 20px;
+
+    border: 1px solid #cbd5e1;
+    border-radius: 9px;
+
+    font-size: 15px;
+    outline: none;
+
+    transition: border-color 0.3s;
+}
+
+input:focus {
+    border-color: #2563eb;
+}
+
+/* Submit Button */
+button {
+    width: 100%;
+    padding: 15px;
+
+    background: #2563eb;
+    color: #ffffff;
+
+    border: none;
+    border-radius: 9px;
+
+    font-size: 16px;
+    font-weight: bold;
+
+    cursor: pointer;
+    transition: background 0.3s, transform 0.2s;
+}
+
+button:hover {
+    background: #1d4ed8;
+    transform: translateY(-2px);
+}
+
+/* Result Container */
+.result {
+    margin-top: 25px;
+    padding: 18px;
+
+    border-radius: 10px;
+    font-size: 16px;
+}
+
+/* Weak Password */
+.weak {
+    background: #fee2e2;
+    color: #dc2626;
+    border: 1px solid #fecaca;
+}
+
+/* Medium Password */
+.medium {
+    background: #fef3c7;
+    color: #b45309;
+    border: 1px solid #fde68a;
+}
+
+/* Strong Password */
+.strong {
+    background: #dcfce7;
+    color: #15803d;
+    border: 1px solid #bbf7d0;
+}
+
+/* Mobile Responsive */
+@media (max-width: 480px) {
+
+    .container {
+        padding: 25px;
+    }
+
+    h1 {
+        font-size: 23px;
+    }
+
+    p {
+        font-size: 14px;
+    }
+}

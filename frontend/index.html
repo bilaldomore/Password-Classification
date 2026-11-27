@@ -1,0 +1,58 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Password Strength Checker</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='index.css') }}">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Password Strength Checker</h1>
+
+        <p>
+            Enter your password below to check its strength
+            using Machine Learning.
+        </p>
+
+        <form method="POST">
+
+            <input
+                type="password"
+                name="password"
+                placeholder="Enter your password"
+                required
+                autocomplete="off"
+            >
+
+            <button type="submit">
+                Check Password
+            </button>
+
+        </form>
+
+        {% if result %}
+
+            <div class="result {{ result|lower }}">
+
+                <h2>
+                    Password Strength: {{ result }}
+                </h2>
+
+            </div>
+
+        {% endif %}
+
+    </div>
+
+</body>
+
+</html>
